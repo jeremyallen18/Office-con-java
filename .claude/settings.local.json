@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(javac -d /tmp/out_check src/random/Menu.java src/random/panel.java)"
+    ]
+  }
+}
